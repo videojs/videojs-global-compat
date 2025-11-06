@@ -1,5 +1,5 @@
 {
-  "name": "videojs-global-compat",
+  "name": "@videojs/global-compat",
   "version": "1.0.1",
   "description": "A fork of global with an internal copy of min-document to improve compatibility with video.js improving security.",
   "keywords": [],
